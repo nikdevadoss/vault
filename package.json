@@ -1,0 +1,13 @@
+{
+    "name": "vault",
+    "private": true,
+    "workspaces": [
+      "packages/*"
+    ],
+    "scripts": {
+        "dev:api": "cd packages/api && uvicorn app.main:app --reload",
+        "dev:mcp": "cd packages/mcp && python app/main.py",
+        "dev:ui": "cd packages/ui && pnpm dev",
+        "health": "curl http://127.0.0.1:8000/health"
+      }
+  }

@@ -1,0 +1,8 @@
+[project]
+name = "vault-api"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "supabase",
+  "python-dotenv"
+]

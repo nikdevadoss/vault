@@ -1,0 +1,5 @@
+{
+  "name": "@vault/shared",
+  "private": true,
+  "type": "module"
+}
